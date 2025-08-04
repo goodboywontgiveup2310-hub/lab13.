@@ -1,0 +1,21 @@
+/* Phần Carousel: tạo nền và chiều cao cho mỗi slide */
+.bg-img1 {
+  background-image: url("img/1.jpeg");
+  background-size: cover;
+  background-color: #000;
+  height: 700px;
+}
+
+.bg-img2 {
+  background-image: url("img/2.jpg");
+  background-size: cover;
+  background-color: #000;
+  height: 700px;
+}
+
+.bg-img3 {
+  background-image: url("img/3.jpg");
+  background-size: cover;
+  background-color: #000;
+  height: 700px;
+}
